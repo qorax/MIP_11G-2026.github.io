@@ -1,21 +1,12 @@
 # 11G PROIECT MIP
 
 ## DESPRE
-Acest github repo contine inforamtile necesare pentru cooperarea echipelor in scopul creari siteului
-
-\
-## Structura siteului
-- `index.html` – Main homepage
-- `about.html` – About the project
-- `css/` – Stylesheets
-- `js/` – JavaScript files
-- `images/` – Images and visual resources
-- `fonts/` – Website fonts
+Acest github repo contine informatiile necesare pentru cooperarea echipelor in scopul creari siteului
 
 ## Contribuitori
 11G
 
-## Ce folosim:
+## Ce vom folosi:
 - HTML
 - CSS
 - JavaScript
